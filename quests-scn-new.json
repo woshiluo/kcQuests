@@ -8,7 +8,41 @@
     "pre": [
       "Fd5",
       "F97"
-    ]
+    ],
+    "rewards": {
+      "items": [
+        {
+          "bonus": "+6",
+          "choose": 3,
+          "count": 1,
+          "group": 1,
+          "kind": "other",
+          "name": "装备保有位"
+        },
+        {
+          "choose": 3,
+          "count": 1,
+          "equip_id": 286,
+          "group": 1,
+          "improvement": 4,
+          "kind": "equipment",
+          "name": "61cm四连装（酸素）鱼雷后期型"
+        },
+        {
+          "choose": 3,
+          "count": 28,
+          "group": 1,
+          "kind": "item",
+          "name": "高速建造材"
+        }
+      ],
+      "resources": {
+        "ammo": 0,
+        "bauxite": 0,
+        "fuel": 0,
+        "steel": 0
+      }
+    }
   },
   "314": {
     "code": "Cs2",
@@ -19,6 +53,30 @@
     "pre": [
       "Cd1",
       "B6"
-    ]
+    ],
+    "rewards": {
+      "items": [
+        {
+          "choose": 1,
+          "count": 1,
+          "group": 0,
+          "kind": "item",
+          "name": "间宫"
+        },
+        {
+          "choose": 1,
+          "count": 3,
+          "group": 0,
+          "kind": "item",
+          "name": "高速修复材"
+        }
+      ],
+      "resources": {
+        "ammo": 1000,
+        "bauxite": 0,
+        "fuel": 300,
+        "steel": 0
+      }
+    }
   }
 }
