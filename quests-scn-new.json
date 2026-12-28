@@ -7,7 +7,64 @@
     "name": "改装驱逐舰“时津风改二”，前线展开！",
     "pre": [
       "Bd3"
-    ]
+    ],
+    "rewards": {
+      "items": [
+        {
+          "choose": 3,
+          "count": 13,
+          "group": 1,
+          "kind": "item",
+          "name": "改修资材"
+        },
+        {
+          "choose": 3,
+          "count": 3,
+          "group": 1,
+          "kind": "item",
+          "name": "勋章"
+        },
+        {
+          "choose": 3,
+          "count": 2,
+          "equip_id": 27,
+          "group": 1,
+          "improvement": 7,
+          "kind": "equipment",
+          "name": "13号对空电探"
+        },
+        {
+          "choose": 3,
+          "count": 2,
+          "equip_id": 266,
+          "group": 2,
+          "improvement": 3,
+          "kind": "equipment",
+          "name": "12.7cm连装炮C型改二"
+        },
+        {
+          "choose": 3,
+          "count": 88,
+          "group": 2,
+          "kind": "item",
+          "name": "高速建造材"
+        },
+        {
+          "choose": 3,
+          "count": 1,
+          "equip_id": 470,
+          "group": 2,
+          "kind": "equipment",
+          "name": "12.7cm连装炮C型改三"
+        }
+      ],
+      "resources": {
+        "ammo": 0,
+        "bauxite": 0,
+        "fuel": 1943,
+        "steel": 2026
+      }
+    }
   },
   "314": {
     "code": "Cs2",
@@ -18,6 +75,30 @@
     "pre": [
       "Cd1",
       "B6"
-    ]
+    ],
+    "rewards": {
+      "items": [
+        {
+          "choose": 1,
+          "count": 1,
+          "group": 0,
+          "kind": "item",
+          "name": "间宫"
+        },
+        {
+          "choose": 1,
+          "count": 3,
+          "group": 0,
+          "kind": "item",
+          "name": "高速修复材"
+        }
+      ],
+      "resources": {
+        "ammo": 1000,
+        "bauxite": 0,
+        "fuel": 300,
+        "steel": 0
+      }
+    }
   }
 }
